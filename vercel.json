@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "functions": {
+    "api/audit_start.py": { "maxDuration": 10  },
+    "api/audit_poll.py":  { "maxDuration": 10  },
+    "api/audit_run.py":   { "maxDuration": 300 }
+  },
+  "routes": [
+    { "src": "/api/(.*)", "dest": "/api/$1" },
+    { "src": "/(.*)",     "dest": "/public/$1" }
+  ]
+}
